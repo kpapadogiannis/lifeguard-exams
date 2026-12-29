@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "Ναυαγοσωστική Exams",
+  "short_name": "Ναυαγοσωστική",
+  "description": "Ανεξάρτητη εφαρμογή προσομοίωσης εξετάσεων και μελέτης για υποψήφιους ναυαγοσώστες (Π.Δ. 71/2020)",
+  "lang": "el",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#06215E",
+  "theme_color": "#0A3EB5",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

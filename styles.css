@@ -1,0 +1,574 @@
+/* Custom Lifeguarding Stylesheet & Theme (#FF791F / #2159D1) */
+
+:root {
+  --brand-primary: #FF791F;
+  --brand-primary-hover: #F4680B;
+  --brand-primary-light: #FFF3EB;
+  --brand-primary-border: #FDBA8C;
+  --brand-secondary: #2159D1;
+  --brand-secondary-hover: #274FAA;
+  --brand-secondary-dark: #2C53AD;
+  --brand-secondary-deep: #335299;
+  --brand-secondary-light: #EEF3FF;
+  --brand-secondary-border: #B3C8F7;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, 'Roboto', sans-serif;
+  color: #254475;
+  background-color: #f1f5f9;
+}
+
+/* Text Selection */
+::selection {
+  background-color: var(--brand-primary);
+  color: #ffffff;
+}
+
+/* Brand Utility Classes (guaranteed offline support without Tailwind JIT) */
+.bg-brand-primary {
+  background-color: var(--brand-primary);
+}
+
+.bg-brand-primary-hover:hover,
+.hover\:bg-brand-primary-hover:hover {
+  background-color: var(--brand-primary-hover);
+}
+
+.bg-brand-primary-soft {
+  background-color: var(--brand-primary-light);
+}
+
+.bg-brand-primary-soft-hover:hover {
+  background-color: #FFE4D1;
+}
+
+.text-brand-primary {
+  color: var(--brand-primary);
+}
+
+.border-brand-primary {
+  border-color: var(--brand-primary);
+}
+
+.border-brand-primary-soft {
+  border-color: var(--brand-primary-border);
+}
+
+.bg-brand-secondary {
+  background-color: var(--brand-secondary);
+}
+
+.bg-brand-secondary-dark {
+  background-color: var(--brand-secondary-dark);
+}
+
+.bg-brand-secondary-deep {
+  background-color: var(--brand-secondary-deep);
+}
+
+.bg-brand-secondary-soft {
+  background-color: var(--brand-secondary-light);
+}
+
+.bg-brand-secondary-soft-hover:hover {
+  background-color: #DCE7FE;
+}
+
+.text-brand-secondary {
+  color: var(--brand-secondary);
+}
+
+.border-brand-secondary {
+  border-color: var(--brand-secondary);
+}
+
+.border-brand-secondary-soft {
+  border-color: var(--brand-secondary-border);
+}
+
+/* Brand Gradients */
+.brand-hero-gradient {
+  background: linear-gradient(135deg, #183C85 0%, #2159D1 62%, #3471F3 100%);
+}
+
+.brand-hero-dots {
+  background-image: radial-gradient(rgba(255, 121, 31, 0.35) 1.2px, transparent 1.2px);
+  background-size: 20px 20px;
+}
+
+.brand-cta-primary {
+  background: linear-gradient(90deg, #FF791F 0%, #F4680B 100%);
+  color: #ffffff;
+  transition: transform 0.15s ease, filter 0.2s ease, box-shadow 0.2s ease;
+}
+
+.brand-cta-primary:hover {
+  filter: brightness(1.06);
+  box-shadow: 0 8px 20px rgba(255, 121, 31, 0.3);
+}
+
+.brand-cta-secondary {
+  background: linear-gradient(90deg, #2159D1 0%, #274FAA 100%);
+  color: #ffffff;
+  transition: transform 0.15s ease, filter 0.2s ease, box-shadow 0.2s ease;
+}
+
+.brand-cta-secondary:hover {
+  filter: brightness(1.08);
+  box-shadow: 0 8px 20px rgba(33, 89, 209, 0.28);
+}
+
+/* Sidebar Brand Theme */
+#main-sidebar {
+  background: linear-gradient(180deg, #183C85 0%, #102B63 100%);
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.sidebar-header-bar {
+  background-color: rgba(16, 43, 99, 0.65);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sidebar-footer-bar {
+  background-color: rgba(16, 43, 99, 0.9);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sidebar-nav-active {
+  background-color: var(--brand-primary);
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow: 0 6px 14px rgba(255, 121, 31, 0.35);
+}
+
+.sidebar-nav-inactive {
+  color: #dbeafe;
+  font-weight: 600;
+}
+
+.sidebar-nav-inactive:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-badge-primary {
+  background-color: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+}
+
+.sidebar-badge-saved {
+  background-color: rgba(255, 121, 31, 0.22);
+  color: #ffd3b3;
+  border: 1px solid rgba(255, 121, 31, 0.45);
+}
+
+.sidebar-about-btn {
+  color: #ffb380;
+  border: 1px solid rgba(255, 121, 31, 0.45);
+}
+
+.sidebar-about-btn:hover {
+  color: #ffffff;
+  background-color: rgba(255, 121, 31, 0.2);
+}
+
+/* Home Action Cards */
+.home-card-primary {
+  border: 2px solid var(--brand-primary-border);
+}
+
+.home-card-secondary {
+  border: 2px solid var(--brand-secondary-border);
+}
+
+.home-bullet-primary {
+  background-color: #FFF6F0;
+  border: 1px solid #FFD5B8;
+}
+
+.home-bullet-primary:hover {
+  background-color: #FFE7D6;
+  border-color: var(--brand-primary);
+}
+
+.home-bullet-secondary {
+  background-color: #F4F7FF;
+  border: 1px solid #C9D8FA;
+}
+
+.home-bullet-secondary:hover {
+  background-color: #E3ECFF;
+  border-color: var(--brand-secondary);
+}
+
+.home-bullet-primary:hover .bullet-title {
+  color: var(--brand-primary-hover);
+}
+
+.home-bullet-secondary:hover .bullet-title {
+  color: var(--brand-secondary);
+}
+
+.dot-primary {
+  background-color: var(--brand-primary);
+}
+
+.dot-secondary {
+  background-color: var(--brand-secondary);
+}
+
+/* Quiz Mode Cards & Focus */
+.mode-card-primary {
+  border: 2px solid var(--brand-primary-border);
+  background-color: #ffffff;
+}
+
+.mode-card-primary:hover {
+  border-color: var(--brand-primary);
+  background-color: #FFF8F3;
+}
+
+.mode-card-secondary {
+  border: 2px solid var(--brand-secondary-border);
+  background-color: #ffffff;
+}
+
+.mode-card-secondary:hover {
+  border-color: var(--brand-secondary);
+  background-color: #F4F7FF;
+}
+
+.quiz-opt-btn {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.quiz-opt-neutral:hover {
+  border-color: var(--brand-secondary);
+  background-color: #F4F7FF;
+}
+
+.brand-select:focus,
+.brand-input:focus {
+  outline: none;
+  border-color: var(--brand-secondary);
+  box-shadow: 0 0 0 3px rgba(33, 89, 209, 0.16);
+}
+
+.brand-progress-fill {
+  background: linear-gradient(90deg, #2159D1 0%, #FF791F 100%);
+}
+
+.btn-bookmark-saved {
+  background-color: var(--brand-primary);
+  border-color: var(--brand-primary-hover);
+  color: #ffffff;
+}
+
+.btn-bookmark-saved:hover {
+  background-color: var(--brand-primary-hover);
+}
+
+/* Accordion Styles */
+.accordion-btn {
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.accordion-btn-open {
+  background-color: #EEF3FF;
+  border-bottom-color: #B3C8F7;
+}
+
+.accordion-btn .accordion-icon {
+  transition: transform 0.25s ease;
+}
+
+.accordion-content {
+  animation: fadeIn 0.25s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Lifeguard Flag Visual Swatches */
+.flag-swatch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 44px;
+  border-radius: 6px;
+  font-size: 9px;
+  font-weight: 900;
+  line-height: 1.05;
+  text-align: center;
+  flex-shrink: 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
+}
+
+.flag-green {
+  background-color: #16a34a;
+  color: #ffffff;
+}
+
+.flag-yellow {
+  background-color: #eab308;
+  color: #0f172a;
+}
+
+.flag-red {
+  background-color: #dc2626;
+  color: #ffffff;
+}
+
+.flag-lifeguard {
+  background-color: #FF791F;
+  color: #0A3EB5;
+  border: 1px solid #F4680B;
+}
+
+.flag-nolifeguard {
+  background-color: #dc2626;
+  color: #ffffff;
+  border: 1px solid #991b1b;
+}
+
+/* Extra Utility Classes not in precompiled tailwind.min.css */
+.min-h-full {
+  min-height: 100%;
+}
+
+.top-4 {
+  top: 1rem;
+}
+
+.left-1\/2 {
+  left: 50%;
+}
+
+.-translate-x-1\/2 {
+  transform: translateX(-50%);
+}
+
+.max-w-md {
+  max-width: 28rem;
+}
+
+.z-\[100\] {
+  z-index: 100;
+}
+
+.items-end {
+  align-items: flex-end;
+}
+
+.justify-end {
+  justify-content: flex-end;
+}
+
+.leading-tight {
+  line-height: 1.25;
+}
+
+.mt-0\.5 {
+  margin-top: 0.125rem;
+}
+
+.h-72 {
+  height: 18rem;
+}
+
+.opacity-20 {
+  opacity: 0.2;
+}
+
+.opacity-\[0\.09\] {
+  opacity: 0.09;
+}
+
+.bg-slate-900\/40 {
+  background-color: rgba(15, 23, 42, 0.4);
+}
+
+.hover\:bg-slate-900\/60:hover {
+  background-color: rgba(15, 23, 42, 0.6);
+}
+
+.border-slate-300\/30 {
+  border-color: rgba(203, 213, 225, 0.3);
+}
+
+@media (min-width: 640px) {
+  .sm\:w-80 {
+    width: 20rem;
+  }
+
+  .sm\:h-80 {
+    height: 20rem;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Footer brand links */
+.brand-link {
+  color: var(--brand-secondary);
+}
+
+.brand-link:hover {
+  color: var(--brand-primary);
+}
+
+/* Mobile Top Bar */
+#mobile-top-bar {
+  background-color: var(--brand-secondary-dark);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: calc(0.625rem + env(safe-area-inset-top, 0px));
+}
+
+/* Scroll & Safe Area Optimization */
+#main-scroll-area {
+  overscroll-behavior-y: contain;
+}
+
+footer {
+  padding-bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px));
+}
+
+/* Pull to refresh */
+#pull-refresh-indicator {
+  will-change: transform;
+  transition: transform 0.2s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* Modals */
+#welcome-modal {
+  z-index: 60;
+}
+
+#legal-modal {
+  z-index: 65;
+}
+
+#welcome-modal-card,
+#legal-modal-card {
+  width: min(92vw, 620px);
+  max-width: 94vw;
+  max-height: 90vh;
+  max-height: 90dvh;
+  overflow-y: auto;
+  background: linear-gradient(160deg, #183C85 0%, #102B63 100%);
+  border: 1px solid rgba(255, 121, 31, 0.35);
+}
+
+/* Mobile Compact Optimization */
+@media (max-width: 768px) {
+  main {
+    padding: 0.5rem !important;
+  }
+
+  .portal-view>div:first-child {
+    padding: 0.85rem 1rem !important;
+    border-radius: 1.25rem !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  .portal-view h1,
+  .portal-view h2 {
+    font-size: 1.15rem !important;
+    line-height: 1.25 !important;
+  }
+
+  #view-quiz .bg-white.border.border-slate-200.rounded-3xl {
+    margin-left: 0.35rem !important;
+    margin-right: 0.35rem !important;
+    padding: 0.85rem !important;
+    border-radius: 1.25rem !important;
+  }
+
+  #quiz-question-card {
+    padding: 0.9rem !important;
+    border-radius: 1rem !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  #quiz-question-text {
+    font-size: 0.95rem !important;
+    margin-bottom: 0.75rem !important;
+  }
+
+  .quiz-opt-btn {
+    padding: 0.65rem 0.75rem !important;
+    font-size: 12.5px !important;
+    border-radius: 0.85rem !important;
+  }
+
+  #btn-prev,
+  #btn-next,
+  #btn-submit-exam,
+  #btn-bookmark-question {
+    padding: 0.55rem 0.85rem !important;
+    font-size: 12px !important;
+    border-radius: 0.75rem !important;
+  }
+}
+
+/* Print styling for quiz results */
+@media print {
+  body {
+    background: white;
+    color: black;
+  }
+
+  .no-print,
+  aside,
+  #mobile-top-bar,
+  footer,
+  #quiz-intro,
+  #quiz-active {
+    display: none !important;
+  }
+
+  #main-scroll-area {
+    padding-left: 0 !important;
+  }
+
+  #quiz-results,
+  #result-details {
+    display: block !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+}
